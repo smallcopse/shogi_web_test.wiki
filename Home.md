@@ -35,3 +35,4 @@ npm run build
 npm run deploy
 ```
 
+https://smallcopse.github.io/shogi_web_test/
