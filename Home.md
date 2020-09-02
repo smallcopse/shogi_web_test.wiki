@@ -6,4 +6,6 @@ https://onedrive.live.com/?authkey=%21ADXFPaoXVeV0uFE&id=67BEC1094A080033%213564
 https://typescript-jp.gitbook.io/deep-dive/tsx/react
 ```cmd
 npx create-react-app my-app --template typescript
+
+npm install gh-pages --save-dev
 ```
